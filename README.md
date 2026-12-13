@@ -1,7 +1,7 @@
 # cyberia.to
 
 Source of https://cyberia.to — one static page, no build step. Public because
-cyberproxy clones it without credentials; a push to `main` reaches the site within a minute.
+front-primary clones it without credentials; a push to `main` reaches the site within a minute.
 
 - `index.html` — the page: the anthem as one thin line on top, the flag and the name under it (the brand
   leads home), the thesis in the middle, nine tiles at the bottom. The full list of projects with their stages is
@@ -61,7 +61,7 @@ cyberproxy clones it without credentials; a push to `main` reaches the site with
   27:09. IPFS particle `QmWPHsA3EPBwkLYGHXLmJpjhrcvmEGvjfw6mqaCuZ9qvQ9`. Built in `~/cyber/atlas.shrugged/set/`.
 - `img/flag.svg` — the flag, used as the icon and the logo; `img/card.html` → `img/card.png` — the social card, rendered from the html with a headless browser at 1200×630.
 - `llms.txt`, `robots.txt`, `sitemap.xml` — the page for agents and crawlers: what cyberia is, the doors, the canon, the symbols; JSON-LD (Organization, WebSite, MusicRecording) sits in the head of `index.html`.
-- `host/` — what runs on cyberproxy: `sync.sh` (cron, every minute, fetch + rsync into the nginx
+- `host/` — what runs on front-primary: `sync.sh` (cron, every minute, fetch + rsync into the nginx
   docroot) and `setup.sh` (one-time install). Not copied to the docroot.
 
 Runbook: `cybernode/sites/cyberia.to/README.md`.

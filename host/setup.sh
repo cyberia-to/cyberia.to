@@ -1,5 +1,5 @@
 #!/bin/bash
-# one-time install on cyberproxy as user cyber: clone, docroot, cron. idempotent.
+# one-time install on front-primary as user cyber: clone, docroot, cron. idempotent.
 #   wget raw.githubusercontent.com/cyberia-to/cyberia.to/main/host/setup.sh
 #   bash setup.sh
 umask 022
